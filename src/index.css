@@ -1,0 +1,105 @@
+@import "tailwindcss";
+
+@theme {
+  --color-olive: #6B8C3E;
+  --color-olive-light: #8BAE5E;
+  --color-olive-dark: #4A6A28;
+  --color-golden: #8B5E3C;
+  --color-golden-light: #A87852;
+  --color-cream: #F5ECD7;
+  --color-cream-dark: #E8DCC8;
+  --color-orange: #D4820A;
+  --color-orange-light: #E89A2A;
+  --color-bg: #FDFAF5;
+  --color-text: #3D2B1F;
+  --color-text-light: #5C4A3E;
+  --color-text-muted: #8A7A6E;
+  --font-cairo: 'Cairo', sans-serif;
+  --font-playfair: 'Playfair Display', serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Cairo', sans-serif;
+  background-color: #FDFAF5;
+  color: #3D2B1F;
+  overflow-x: hidden;
+}
+
+.font-playfair {
+  font-family: 'Playfair Display', serif;
+}
+
+.font-cairo {
+  font-family: 'Cairo', sans-serif;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F5ECD7;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #6B8C3E;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #4A6A28;
+}
+
+/* Glassmorphism */
+.glass {
+  background: rgba(253, 250, 245, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+/* Floating animation */
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-15px); }
+}
+
+.animate-float {
+  animation: float 4s ease-in-out infinite;
+}
+
+.animate-float-delay {
+  animation: float 4s ease-in-out infinite;
+  animation-delay: 1s;
+}
+
+.animate-float-delay-2 {
+  animation: float 4s ease-in-out infinite;
+  animation-delay: 2s;
+}
+
+/* Pulse glow */
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(212, 130, 10, 0.4); }
+  50% { box-shadow: 0 0 20px 10px rgba(212, 130, 10, 0.2); }
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+/* Shimmer */
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.animate-shimmer {
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+  background-size: 200% 100%;
+  animation: shimmer 2s infinite;
+}
